@@ -1,0 +1,33 @@
+WolfEye-Sentinel/
+├── backend/                          # 🧠 The Brain (Python + FastAPI + Scapy)
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py                   # The Entry Point (Starts the API Server)
+│   │   ├── sniffer.py                # The Ears (Captures packets in background)
+│   │   ├── detector.py               # The Logic (Analyzes stats & finds anomalies)
+│   │   ├── database.py               # Database Connection (SQLite)
+│   │   └── models.py                 # Data Models (Defines what a "Packet" looks like)
+│   ├── logs/                         # Stores text logs (for debugging)
+│   │   └── wolfeye.log
+│   ├── wolfeye.db                    # The Database (Auto-created by Python)
+│   ├── requirements.txt              # Python Dependencies
+│   └── .env                          # Secret Configs (API Keys, Settings)
+│
+├── frontend/                         # 💻 The Face (Next.js + Tailwind)
+│   ├── public/                       # Static assets (Images, Icons)
+│   ├── src/
+│   │   ├── app/                      # Next.js Pages (App Router)
+│   │   │   ├── page.tsx              # The Main Dashboard View
+│   │   │   └── layout.tsx            # Global Layout (Navbar, Footer)
+│   │   ├── components/               # Reusable UI Parts
+│   │   │   ├── LiveTrafficChart.tsx  # Real-time Graph Component
+│   │   │   ├── AlertFeed.tsx         # List of detected anomalies
+│   │   │   └── Navbar.tsx
+│   │   └── services/
+│   │       └── api.ts                # Functions to fetch data from Backend
+│   ├── package.json                  # Frontend Dependencies
+│   ├── tsconfig.json                 # TypeScript Config
+│   └── tailwind.config.ts            # Styling Config
+│
+├── .gitignore                        # Files to ignore (node_modules, .env, etc.)
+└── README.md                         # Project Documentation & Setup Guide
