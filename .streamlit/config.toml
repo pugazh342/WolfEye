@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#4f46e5"  # Indigo 600 (The Blue)
+backgroundColor = "#f8fafc" # Slate 50 (The Background)
+secondaryBackgroundColor = "#ffffff" # White (The Cards)
+textColor = "#0f172a" # Slate 900 (The Text)
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
